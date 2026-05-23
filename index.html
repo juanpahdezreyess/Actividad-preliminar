@@ -1,71 +1,70 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Instructivo de Manufactura - Identificador</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instructivo de Manufactura</title>
 
   <style>
+
     *{
       margin:0;
       padding:0;
       box-sizing:border-box;
-      font-family: Arial, sans-serif;
+      font-family:Arial, sans-serif;
     }
 
     body{
-      background:#f5f5f5;
+      background:#f3f4f6;
       color:#222;
-      line-height:1.6;
+      line-height:1.7;
     }
 
     .container{
       width:90%;
-      max-width:1000px;
+      max-width:1100px;
       margin:40px auto;
       background:white;
-      padding:40px;
-      border-radius:16px;
-      box-shadow:0 0 20px rgba(0,0,0,0.1);
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 0 25px rgba(0,0,0,0.1);
     }
 
-    .cover{
+    .hero{
+      background:linear-gradient(135deg,#2563eb,#1e40af);
+      color:white;
       text-align:center;
-      padding:80px 20px;
-      border-bottom:3px solid #ddd;
-      margin-bottom:40px;
+      padding:70px 20px;
     }
 
-    .cover h1{
-      font-size:42px;
+    .hero h1{
+      font-size:48px;
       margin-bottom:20px;
-      color:#1f2937;
     }
 
-    .cover h2{
+    .hero h2{
       font-size:28px;
-      color:#555;
+      font-weight:normal;
       margin-bottom:40px;
     }
 
-    .info{
+    .hero p{
       font-size:18px;
-      margin:10px 0;
+      margin:8px 0;
     }
 
     section{
-      margin-bottom:50px;
+      padding:50px;
+      border-bottom:1px solid #e5e7eb;
     }
 
     section h2{
-      font-size:32px;
-      margin-bottom:20px;
-      color:#111827;
-      border-left:6px solid #2563eb;
-      padding-left:15px;
+      font-size:34px;
+      margin-bottom:25px;
+      color:#1d4ed8;
     }
 
-    p{
+    section p{
       font-size:18px;
       margin-bottom:20px;
       text-align:justify;
@@ -80,244 +79,269 @@
     table th{
       background:#2563eb;
       color:white;
-      padding:15px;
+      padding:16px;
       font-size:18px;
     }
 
     table td{
+      padding:16px;
       border:1px solid #ddd;
-      padding:15px;
       font-size:17px;
     }
 
     .step{
-      margin-top:40px;
-      background:#fafafa;
-      border-radius:12px;
-      padding:25px;
+      background:#f9fafb;
+      padding:30px;
+      border-radius:14px;
+      margin-top:35px;
       border:1px solid #e5e7eb;
     }
 
     .step h3{
-      font-size:26px;
+      font-size:28px;
       margin-bottom:15px;
-      color:#1d4ed8;
+      color:#1e40af;
     }
 
     .step img{
       width:100%;
-      max-width:700px;
-      border-radius:12px;
       margin-top:20px;
-      border:2px solid #ddd;
+      border-radius:14px;
+      border:3px solid #d1d5db;
     }
 
     .final-product{
       text-align:center;
-      margin-top:30px;
     }
 
     .final-product img{
-      width:350px;
+      width:60%;
+      max-width:450px;
+      margin-top:25px;
       border-radius:16px;
-      border:3px solid #2563eb;
-      margin-top:20px;
+      border:4px solid #2563eb;
     }
 
     footer{
       text-align:center;
-      margin-top:60px;
-      padding-top:20px;
-      border-top:2px solid #ddd;
-      color:#666;
+      padding:30px;
+      background:#111827;
+      color:white;
+      font-size:16px;
     }
 
     @media(max-width:768px){
-      .container{
-        padding:20px;
+
+      .hero h1{
+        font-size:34px;
       }
 
-      .cover h1{
-        font-size:30px;
+      .hero h2{
+        font-size:22px;
+      }
+
+      section{
+        padding:30px;
       }
 
       section h2{
-        font-size:26px;
+        font-size:28px;
       }
+
+      .final-product img{
+        width:100%;
+      }
+
     }
+
   </style>
 </head>
 
 <body>
 
-  <div class="container">
+<div class="container">
 
-    <!-- PORTADA -->
-    <div class="cover">
-      <h1>INSTRUCTIVO DE MANUFACTURA</h1>
-      <h2>Identificador para Camisa</h2>
+  <!-- PORTADA -->
+  <div class="hero">
+    <h1>INSTRUCTIVO DE MANUFACTURA</h1>
+    <h2>Identificador para Camisa</h2>
 
-      <div class="info"><strong>Alumno:</strong> Juan Pablo Jesús Hernández Reyes</div>
-      <div class="info"><strong>Materia:</strong> Manufactura e Ingeniería</div>
-      <div class="info"><strong>Fecha:</strong> 23 de mayo de 2026</div>
+    <p><strong>Alumno:</strong> Juan Pablo Jesús Hernández Reyes</p>
+    <p><strong>Materia:</strong> Manufactura e Ingeniería</p>
+    <p><strong>Fecha:</strong> 23 de mayo de 2026</p>
+  </div>
+
+  <!-- INTRODUCCIÓN -->
+  <section>
+
+    <h2>Introducción</h2>
+
+    <p>
+      La manufactura moderna permite crear productos funcionales mediante procesos
+      organizados y eficientes. En este proyecto se desarrolló un identificador
+      personalizado para portar en la camisa utilizando materiales resistentes,
+      ligeros y fáciles de trabajar.
+    </p>
+
+    <p>
+      El objetivo es aplicar conceptos básicos de diseño, selección de materiales
+      y procesos de manufactura para crear un producto funcional y estético.
+    </p>
+
+  </section>
+
+  <!-- MATERIALES -->
+  <section>
+
+    <h2>Materiales Utilizados</h2>
+
+    <table>
+
+      <tr>
+        <th>Material</th>
+        <th>Razón de Selección</th>
+      </tr>
+
+      <tr>
+        <td>Acrílico</td>
+        <td>Ligero, resistente y fácil de cortar.</td>
+      </tr>
+
+      <tr>
+        <td>Vinil adhesivo</td>
+        <td>Permite personalizar el nombre fácilmente.</td>
+      </tr>
+
+      <tr>
+        <td>Seguro metálico</td>
+        <td>Sirve para sujetar el identificador a la camisa.</td>
+      </tr>
+
+      <tr>
+        <td>Pegamento industrial</td>
+        <td>Brinda resistencia y durabilidad.</td>
+      </tr>
+
+    </table>
+
+  </section>
+
+  <!-- DISEÑO -->
+  <section>
+
+    <h2>Razones del Diseño</h2>
+
+    <p>
+      El identificador fue diseñado con forma rectangular para facilitar la lectura
+      del nombre. Los colores contrastantes permiten mayor visibilidad y el tamaño
+      compacto brinda comodidad al momento de utilizarlo.
+    </p>
+
+    <p>
+      Además, el sujetador metálico mejora la seguridad y durabilidad del producto.
+    </p>
+
+  </section>
+
+  <!-- PROCESO -->
+  <section>
+
+    <h2>Proceso de Manufactura</h2>
+
+    <!-- PASO 1 -->
+    <div class="step">
+
+      <h3>1. Diseño del Identificador</h3>
+
+      <p>
+        Primero se realizó un boceto considerando el tamaño, color y distribución
+        del nombre.
+      </p>
+
+      <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="Diseño del identificador">
+
     </div>
 
-    <!-- INTRODUCCIÓN -->
-    <section>
-      <h2>Introducción</h2>
+    <!-- PASO 2 -->
+    <div class="step">
+
+      <h3>2. Corte del Material</h3>
 
       <p>
-        La manufactura moderna permite crear productos funcionales mediante procesos
-        organizados y eficientes. En este proyecto se desarrolló un identificador
-        personalizado para portar en la camisa, utilizando materiales económicos,
-        resistentes y fáciles de trabajar.
+        Posteriormente se cortó la base de acrílico utilizando herramientas
+        de precisión para obtener un acabado uniforme.
       </p>
+
+      <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" alt="Corte del material">
+
+    </div>
+
+    <!-- PASO 3 -->
+    <div class="step">
+
+      <h3>3. Ensamble</h3>
 
       <p>
-        El objetivo de este trabajo es aplicar conceptos básicos de diseño,
-        selección de materiales y procesos de manufactura para crear un producto
-        funcional y estético.
+        Después se colocó el nombre utilizando vinil adhesivo y se pegó el
+        seguro metálico en la parte trasera.
       </p>
-    </section>
 
-    <!-- MATERIALES -->
-    <section>
-      <h2>Materiales Utilizados</h2>
+      <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop" alt="Ensamble">
 
-      <table>
-        <tr>
-          <th>Material</th>
-          <th>Razón de Selección</th>
-        </tr>
+    </div>
 
-        <tr>
-          <td>Acrílico</td>
-          <td>Es ligero, resistente y fácil de cortar.</td>
-        </tr>
+    <!-- PASO 4 -->
+    <div class="step">
 
-        <tr>
-          <td>Vinil Adhesivo</td>
-          <td>Permite personalizar el nombre fácilmente.</td>
-        </tr>
-
-        <tr>
-          <td>Seguro Metálico</td>
-          <td>Sirve para sujetar el identificador a la camisa.</td>
-        </tr>
-
-        <tr>
-          <td>Pegamento Industrial</td>
-          <td>Proporciona resistencia y durabilidad.</td>
-        </tr>
-      </table>
-    </section>
-
-    <!-- DISEÑO -->
-    <section>
-      <h2>Razones del Diseño</h2>
+      <h3>4. Producto Terminado</h3>
 
       <p>
-        El identificador fue diseñado con forma rectangular para facilitar la lectura
-        del nombre. Se eligieron colores contrastantes para mejorar la visibilidad
-        y un tamaño compacto para hacerlo cómodo de portar.
+        Finalmente se revisó la calidad del producto para asegurar que fuera
+        resistente, legible y funcional.
       </p>
 
-      <p>
-        Además, el sujetador metálico proporciona mayor seguridad y durabilidad,
-        permitiendo usar el identificador en diferentes tipos de camisa.
-      </p>
-    </section>
+      <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop" alt="Producto terminado">
 
-    <!-- PROCESO -->
-    <section>
-      <h2>Proceso de Manufactura</h2>
+    </div>
 
-      <!-- PASO 1 -->
-      <div class="step">
-        <h3>1. Diseño del Identificador</h3>
+  </section>
 
-        <p>
-          Primero se realizó un boceto del identificador considerando el tamaño,
-          color y distribución del nombre.
-        </p>
+  <!-- PRODUCTO FINAL -->
+  <section class="final-product">
 
-        <!-- CAMBIA ESTA IMAGEN -->
-        <img src="imagenes/diseno.jpg" alt="Diseño del identificador">
-      </div>
+    <h2>Producto Final</h2>
 
-      <!-- PASO 2 -->
-      <div class="step">
-        <h3>2. Corte del Material</h3>
+    <p>
+      Resultado final del identificador listo para utilizarse en la camisa.
+    </p>
 
-        <p>
-          Posteriormente se cortó la base de acrílico utilizando herramientas
-          de precisión para obtener un acabado uniforme.
-        </p>
+    <img src="https://images.unsplash.com/photo-1586880244406-556ebe35f282?q=80&w=1200&auto=format&fit=crop" alt="Producto final">
 
-        <!-- CAMBIA ESTA IMAGEN -->
-        <img src="imagenes/corte.jpg" alt="Corte del material">
-      </div>
+  </section>
 
-      <!-- PASO 3 -->
-      <div class="step">
-        <h3>3. Ensamble</h3>
+  <!-- CONCLUSIÓN -->
+  <section>
 
-        <p>
-          Después se colocó el nombre utilizando vinil adhesivo y se pegó el
-          seguro metálico en la parte trasera del identificador.
-        </p>
+    <h2>Conclusión</h2>
 
-        <!-- CAMBIA ESTA IMAGEN -->
-        <img src="imagenes/ensamble.jpg" alt="Ensamble del identificador">
-      </div>
+    <p>
+      La elaboración de este identificador permitió comprender la importancia
+      de los procesos de manufactura, la correcta selección de materiales y el
+      diseño funcional de un producto.
+    </p>
 
-      <!-- PASO 4 -->
-      <div class="step">
-        <h3>4. Producto Terminado</h3>
+    <p>
+      También se observó cómo la organización y planeación ayudan a obtener
+      resultados de calidad.
+    </p>
 
-        <p>
-          Finalmente se revisó la calidad del producto para asegurar que fuera
-          resistente, legible y funcional.
-        </p>
+  </section>
 
-        <!-- CAMBIA ESTA IMAGEN -->
-        <img src="imagenes/final.jpg" alt="Producto terminado">
-      </div>
-    </section>
+  <footer>
+    Proyecto de Manufactura e Ingeniería — 2026
+  </footer>
 
-    <!-- PRODUCTO FINAL -->
-    <section class="final-product">
-      <h2>Producto Final</h2>
-
-      <p>
-        Resultado final del identificador terminado listo para usarse.
-      </p>
-
-      <!-- CAMBIA ESTA IMAGEN -->
-      <img src="imagenes/producto-final.jpg" alt="Producto final">
-    </section>
-
-    <!-- CONCLUSIÓN -->
-    <section>
-      <h2>Conclusión</h2>
-
-      <p>
-        La elaboración de este identificador permitió comprender la importancia
-        de los procesos de manufactura, la selección adecuada de materiales y el
-        diseño funcional de un producto.
-      </p>
-
-      <p>
-        También se observó cómo la planeación y organización ayudan a obtener
-        resultados de calidad dentro de un proceso productivo.
-      </p>
-    </section>
-
-    <footer>
-      Proyecto de Manufactura e Ingeniería — 2026
-    </footer>
-
-  </div>
+</div>
 
 </body>
 </html>
